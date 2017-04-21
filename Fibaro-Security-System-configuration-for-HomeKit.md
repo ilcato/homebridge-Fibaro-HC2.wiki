@@ -25,3 +25,23 @@ In Fibaro Home Center:
 * Scene must have flag "Do not allow alarm to stop scene while alarm is running" checked.
 
 
+Example scene Lua code for SetNightArmed (device IDs are just examples):
+
+```
+--[[
+%% properties
+%% events
+%% globals
+--]]
+
+fibaro:call(200, "setArmed", "0");
+fibaro:call(201, "setArmed", "1");
+fibaro:call(203, "setArmed", "0");
+fibaro:call(204, "setArmed", "1");
+fibaro:call(301, "setArmed", "0");
+fibaro:call(310, "setArmed", "1");
+fibaro:call(400, "setArmed", "0");
+
+fibaro:setGlobal("SecuritySystem", "NightArmed")
+
+```
