@@ -45,3 +45,5 @@ fibaro:call(400, "setArmed", "0");
 fibaro:setGlobal("SecuritySystem", "NightArmed")
 
 ```
+
+* In Alarm Panel of Fibaro Home Center call the scene for setting SetAlarmTriggered in the global variable and take further actions (e.g.: play the siren).
