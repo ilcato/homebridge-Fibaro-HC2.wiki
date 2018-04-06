@@ -1,0 +1,1 @@
+The plugin is now able to speak with the IFTTT Maker Channel aka Webhooks.
