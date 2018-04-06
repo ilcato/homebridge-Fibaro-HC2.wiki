@@ -8,5 +8,5 @@ In order to allow it:
  + **hb_fhc2_value_set**: for signalling a change in a characteristic value coming from HomeKit
 3. use the WebHook values in IFTTT. The values are:
  + value1: the Home Center device ID. Always present.
- + value2: the Characteristic Display Name with spaces replaced by "_" (e.g.: "Motion Detected" -> "Motion _Detected"). Present for hb_fhc2_value_get and hb_fhc2_value_set.
- + value3: the Characteristic value.Present for hb_fhc2_value_get and hb_fhc2_value_set.
+ + value2: for **hb_fhc2_value_get** the Characteristic Display Name with spaces replaced by "_" (e.g.: "Motion Detected" -> "Motion _Detected"). For **hb_fhc2_value_set** the action name (e.g.: "TurnOn").
+ + value3: the value of the Characteristic or the Action. Present for hb_fhc2_value_get and hb_fhc2_value_set.
