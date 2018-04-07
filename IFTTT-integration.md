@@ -2,7 +2,7 @@ The plugin is now able to speak with the IFTTT Maker Channel aka Webhooks.
 
 In order to allow it:
 1. specify your IFTTT makerkey in the corresponding config.json parameter.
-2. enable the notification of the different events by setting the "enableIFTTTnotification" parameter: "all" for all kind of events, "hc" for change events coming from Home Center, "hk" for change events coming from HomeKit.
+2. enable the notification of the different events by setting the "enableIFTTTnotification" parameter: "all" for all kind of events, "hc" for change events coming from Home Center, "hk" for change events coming from HomeKit, "none" for disabling notification; default is "none".
 3. configure the WebHook event in IFTTT. The Event name in the hook will be:
  + **hb_fhc2_lock_error**: for signalling a failure in setting a target lock state
  + **hb_fhc2_value_get**: for signalling a change in a characteristic value coming from Home Center
