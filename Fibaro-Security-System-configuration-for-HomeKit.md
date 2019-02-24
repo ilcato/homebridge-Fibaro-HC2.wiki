@@ -45,5 +45,16 @@ fibaro:call(400, "setArmed", "0");
 fibaro:setGlobal("SecuritySystem", "NightArmed")
 
 ```
+The SetAlarmTriggered MUST contain the following code plus any logic you want to execute after the alarm is triggered (ex.: turn on a siren):
 
-* In Alarm Panel of Fibaro Home Center call the scene for setting SetAlarmTriggered in the global variable and take further actions (e.g.: play the siren).
+```
+--[[
+%% properties
+%% events
+%% globals
+--]]
+
+fibaro:setGlobal("SecuritySystem", "AlarmTriggered")
+
+```
+* In Alarm Panel of Fibaro Home Center the SetAlarmTriggered scene MUST be added (advance section) and activated.
